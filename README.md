@@ -6,10 +6,10 @@ This project is a simple HTML file validator developed using Python. It checks H
 
 ## Project Files
 
-- `main.py` – Handles command-line input and runs the validator.
-- `validator.py` – Reads the HTML file and performs the validation.
-- `stack.py` – Contains the custom stack implementation used to track HTML tags.
-and valid.html, invalid.html invalid missing doctype.html for testing
+- 'main.py' – Handles command-line input and runs the validator.
+- 'validator.py' – Reads the HTML file and performs the validation.
+- 'stack.py' – Contains the custom stack implementation used to track HTML tags.
+- 'valid.html', 'invalid.html', 'invalid_missing_doctype.html' for testing
 
 ## Features
 
